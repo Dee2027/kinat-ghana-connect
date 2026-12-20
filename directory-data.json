@@ -44278,6 +44278,557 @@
       "image_status": "Official portrait not yet linked",
       "source": "https://parliament.gh/members?mp=94277",
       "verification_status": "Parliament of Ghana member profile; checked 20 December 2026"
+    },
+    {
+      "name": "Family Health Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "Teshie, Accra",
+      "aliases": [
+        "Family Health University Hospital",
+        "Family Health Hospital Teshie"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "University of Ghana Medical Centre",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "Legon, Accra",
+      "aliases": [
+        "UGMC"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Ridge Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "North Ridge, Accra",
+      "aliases": [
+        "Greater Accra Regional Hospital",
+        "GARH",
+        "Ridge Regional Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "International Maritime Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "Tema",
+      "aliases": [
+        "IMaH"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Euracare Advanced Diagnostics and Heart Centre",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "Airport Residential Area, Accra",
+      "aliases": [
+        "Euracare",
+        "Euracare Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "The Trust Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "Osu, Accra",
+      "aliases": [
+        "Trust Hospital",
+        "SSNIT Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Lekma Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "Teshie, Accra",
+      "aliases": [
+        "LEKMA Polyclinic",
+        "LEKMA Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Winneba Trauma and Specialist Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Central",
+      "location": "Winneba",
+      "aliases": [
+        "Winneba Specialist Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Effia Nkwanta Regional Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Western",
+      "location": "Sekondi-Takoradi",
+      "aliases": [
+        "Effia Nkwanta Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Eastern Regional Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Eastern",
+      "location": "Koforidua",
+      "aliases": [
+        "Koforidua Regional Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Volta Regional Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Volta",
+      "location": "Ho",
+      "aliases": [
+        "VRH"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Holy Family Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Bono East",
+      "location": "Techiman",
+      "aliases": [
+        "Holy Family Hospital Techiman"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Upper West Regional Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Upper West",
+      "location": "Wa",
+      "aliases": [
+        "Wa Regional Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Northern Regional Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Northern",
+      "location": "Tamale",
+      "aliases": [
+        "Tamale Regional Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Baptist Medical Centre",
+      "category": "Hospitals & clinics",
+      "region": "North East",
+      "location": "Nalerigu",
+      "aliases": [
+        "BMC Nalerigu"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Sefwi Wiawso Government Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Western North",
+      "location": "Sefwi Wiawso",
+      "aliases": [
+        "Sefwi Wiaso Government Hospital"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Kumasi South Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Ashanti",
+      "location": "Kumasi",
+      "aliases": [
+        "Kumasi South"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "St. Michael’s Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Ashanti",
+      "location": "Pramso",
+      "aliases": [
+        "St Michaels Hospital Pramso"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Aisha Hospital",
+      "category": "Hospitals & clinics",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "Aisha Hospital Ghana"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Priority hospital search sample; confirm current facility details directly with the provider."
+    },
+    {
+      "name": "Ministry of Health",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoH"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Defence",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoD"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Energy and Green Transition",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoEGT"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Roads and Highways",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoRH"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Transport",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoT"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Sports and Recreation",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoSR"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Office of the Attorney-General and Ministry of Justice",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "AG",
+        "Attorney General",
+        "Ministry of Justice"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Lands and Natural Resources",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MLNR"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Local Government, Chieftaincy and Religious Affairs",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MLGCRA"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Foreign Affairs",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MFA"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Communication, Digital Technology and Innovations",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MCDTI",
+        "Ministry of Communication",
+        "Ministry of Communications"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Environment, Science and Technology",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MEST"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Youth Development and Empowerment",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MYDE"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Works, Housing and Water Resources",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MWHWR"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Gender, Children and Social Protection",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoGCSP"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Tourism, Culture and Creative Arts",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MTCCA"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Labour, Jobs and Employment",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MLJE"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Food and Agriculture",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoFA"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Fisheries and Aquaculture",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoFAq"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Ministry of Trade, Agribusiness and Industry",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MoTAI"
+      ],
+      "verification": "Needs official-source verification",
+      "description": "Current ministry name under the Civil Service (Ministries) Instrument, 2025; contact details not added without official confirmation."
+    },
+    {
+      "name": "Office of the President",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "Presidency"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Ghana Audit Service",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "GAS"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Controller and Accountant-General’s Department",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "CAGD",
+        "Controller and Accountant General"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Bank of Ghana",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "BoG",
+        "Central Bank"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Social Security and National Insurance Trust",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "SSNIT"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "National Information Technology Agency",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "NITA"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Energy Commission",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "EC Ghana Energy"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Ghana Enterprises Agency",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "GEA"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Mental Health Authority",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "MHA"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Registrar-General’s Department",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "RGD"
+      ],
+      "verification": "Needs official-source verification"
+    },
+    {
+      "name": "Births and Deaths Registry",
+      "category": "Government services",
+      "region": "Greater Accra",
+      "location": "Accra",
+      "aliases": [
+        "BDR"
+      ],
+      "verification": "Needs official-source verification"
     }
   ],
   "data_notes": [
@@ -44297,17 +44848,18 @@
     "AT Ghana, CalBank, First Atlantic Bank and PRESEC-Legon website URLs updated to currently published official domains. Website reachability can vary by network/browser.",
     "MP roster remains incomplete and must not be described as all 276 members until a complete official current roster is imported and checked.",
     "Emergency services split into Ghana Police Service, Ghana National Fire Service, Ambulance & Emergency Services, and Disaster Management (NADMO). Police station contact numbers transcribed from official Ghana Police Service regional station-contact pages where published; some numbers are shared regional/divisional contacts and some stations have no direct number published. Source/contact metadata retained per police record.",
-    "Public submission interface prepared: add-business and suggest-correction forms are presented as pending-review workflows. Public users cannot directly edit published records. Secure persistence, private administrator approval, and publication require the Cloudflare Worker/D1 backend to be deployed and configured; no OTP is enabled in this version."
+    "Public submission interface prepared: add-business and suggest-correction forms are presented as pending-review workflows. Public users cannot directly edit published records. Secure persistence, private administrator approval, and publication require the Cloudflare Worker/D1 backend to be deployed and configured; no OTP is enabled in this version.",
+    "2026-12-20: Added priority ministry, public-agency and major-hospital search samples. Contact details omitted unless confirmed."
   ],
-  "total_records": 2527,
+  "total_records": 2577,
   "record_counts": {
     "Banks & finance": 157,
     "Ghana National Fire Service": 2,
     "Ghana Police Service": 549,
     "Disaster Management (NADMO)": 1,
     "Ambulance & Emergency Services": 427,
-    "Government services": 104,
-    "Hospitals & clinics": 303,
+    "Government services": 135,
+    "Hospitals & clinics": 322,
     "Pharmacies": 153,
     "SHS": 358,
     "Shops & businesses": 199,
