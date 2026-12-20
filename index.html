@@ -5,7 +5,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:radial-gradient(ellipse at 85% 12%,#e6efe8 0,transparent 35%),linear-gradient(180deg,#f8faf7 0%,#f2f6f2 100%);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
 header{padding:14px 5%;font-weight:850;border-bottom:1px solid #e2e9e3;background:#fff;display:flex;align-items:center;gap:13px;position:relative;z-index:2}
-.logo{display:grid;place-items:center;background:linear-gradient(145deg,#087044,#06432e);border:1px solid #d5b44d;border-radius:12px;width:46px;height:46px;font-size:25px;line-height:1;box-shadow:0 5px 14px #063b2b22}
+.logo{display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(to bottom,#ce1126 0 33.333%,#fcd116 33.333% 66.666%,#006b3f 66.666% 100%);border:1px solid #d5b44d;border-radius:12px;width:46px;height:46px;line-height:1;box-shadow:0 5px 14px #063b2b22}.logo .flag-star{color:#111;font-size:17px;font-weight:900;line-height:1;text-shadow:0 0 1px #fff;z-index:1}
 .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 25%,#1d8059 0,transparent 26%),radial-gradient(circle at 10% 100%,#0e704b 0,transparent 35%),linear-gradient(120deg,#052f24,#075b3d 58%,#0c6746);color:white;padding:56px 5% 62px}
 .hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%;pointer-events:none}
 .hero:before{width:430px;height:430px;right:-90px;top:-210px;box-shadow:0 0 0 34px #ffffff08,0 0 0 70px #ffffff06}
@@ -37,7 +37,7 @@ main{max-width:1120px;margin:auto;padding:34px 5% 64px}
 footer{background:#062f23;color:#eaf3ed;padding:27px 5%;font-size:.9rem;text-align:center}footer a{color:#f4d778}.small{font-size:.85rem;color:var(--muted)}
 @media(max-width:650px){.results{grid-template-columns:1fr}.search{flex-direction:column}.search button{width:100%}.controls>*{width:100%}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filter{font-size:.84rem;padding:11px 10px;min-height:56px;gap:7px}.toolbar h2{font-size:1.45rem}}
 </style></head><body>
-<header><span class="logo" aria-label="Ghana flag">🇬🇭</span><span>KINAT GHANA CONNECT</span></header>
+<header><span class="logo" role="img" aria-label="Flag of Ghana"><span class="flag-star">★</span></span><span>KINAT GHANA CONNECT</span></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">GHANA'S NATIONAL DIRECTORY</div><h1>Everything Ghana. One destination.</h1><p>Find public services, schools, healthcare, banks and businesses across all 16 regions.</p><form class="search" id="searchForm"><input id="query" type="search" placeholder="Search by name, short name or abbreviation (e.g. PRESEC, ADB, KNUST)…" aria-label="Search directory"><button type="submit">Search</button></form></div></section>
 <main><div class="notice"><b>Directory information:</b> Contact details are provided for public discovery. Please confirm important information directly with the institution before relying on it.</div>
 <div class="toolbar"><h2>Browse the directory</h2><span class="count" id="count" aria-live="polite">Loading directory…</span></div><div class="filters" id="filters"></div>
